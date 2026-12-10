@@ -3,6 +3,7 @@ name = "scared-contrib"
 version = "0.1.0"
 description = "Python libraries and snippets for Eshard's SCAred"
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "Barrett Tieman", email = "tieman.bk@gmail.com" }
 ]
@@ -15,17 +16,18 @@ dependencies = [
 ]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
-[tool.black]
-target-version = ['py311']
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I"]
 
 [dependency-groups]
 dev = [
-    "black>=25.11.0",
-    "flake8>=7.3.0",
-    "isort>=6.1.0",
     "pytest>=8.4.2",
     "python-lsp-server>=1.14.0",
     "ruff>=0.15.14",

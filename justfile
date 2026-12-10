@@ -5,6 +5,5 @@ test-single args="" file="" func="":
     pytest {{args}} -o log_cli=True {{file}}::{{func}}
 
 lint:
-    isort .
-    black .
-    flake8 .
+    ruff check --fix .
+    ruff format .

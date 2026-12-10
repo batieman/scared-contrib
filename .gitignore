@@ -8,3 +8,8 @@ tmp/
 build
 htmlcov
 __pycache__/
+
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/

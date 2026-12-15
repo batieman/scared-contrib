@@ -1,6 +1,6 @@
 [project]
 name = "scared-contrib"
-version = "0.1.0"
+version = "0.2.0"
 description = "Python libraries and snippets for Eshard's SCAred"
 readme = "README.md"
 license = "MIT"

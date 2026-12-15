@@ -11,7 +11,7 @@ pip install git+https://github.com/batieman/scared-contrib.git
 
 ## Contents
 
-- `preprocesses`: LMS filter, Wiener filter, scikit-learn transformer wrapper
+- `preprocesses`: LMS filter, Wiener filter, LDA projection, scikit-learn transformer wrapper
 - `analysis`: classifier-based profiled attacks, MBV reverse analysis
 - `point_selectors`: leakage point selection from a reverse analysis
 - `Shuffler`: random trace subsets of a trace header set
